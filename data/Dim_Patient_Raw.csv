@@ -1,0 +1,1801 @@
+Patient_ID,Gender,Age,City,Zip_Code,Chronic_Condition_Flag
+PT-10000,Female,25,Flint,48503,No
+PT-10001,female ,32,Burton,48509,Yes
+PT-10002,Male,76,Davison,48423,Yes
+PT-10003,Male,38,Grand Blanc,48439,No
+PT-10004,Female,31,Saginaw,48601,Yes
+PT-10005,Female,62,Fenton,48430,No
+PT-10006,Female,75,Davison,48423,No
+PT-10007,Male,66,Burton,48509,No
+PT-10008,Male,71,Fenton,48430,Yes
+PT-10009,Male,36,Grand Blanc,48439,No
+PT-10010,Female,23,Davison,48423,No
+PT-10011,female ,82,Grand Blanc,48439,Yes
+PT-10012,Male,45,Davison,48423,No
+PT-10013,Female,46,Saginaw,48601,No
+PT-10014,Female,78,Flint,48503,Yes
+PT-10015,Female,63,Grand Blanc,48439,Yes
+PT-10016,Female,61,Fenton,48430,Yes
+PT-10017,Male,95,Flint,48503,Yes
+PT-10018,Female,39,Davison,48423,No
+PT-10019,Female,70,Grand Blanc,48439,Yes
+PT-10020,Male,53,Grand Blanc,48439,No
+PT-10021,Female,57,Saginaw,48601,No
+PT-10022,Female,82,Fenton,48430,No
+PT-10023,Female,62,Davison,48423,Yes
+PT-10024,Female,62,Flint,48503,Yes
+PT-10025,Male,73,Fenton,48430,Yes
+PT-10026,Female,44,Burton,48509,No
+PT-10027,Male,35,Burton,48509,No
+PT-10028,Male,31,Fenton,48430,No
+PT-10029,Female,12,Burton,48509,No
+PT-10030,Male,93,Flint,48503,No
+PT-10031,Female,29,Flint,48503,No
+PT-10032,Female,47,Fenton,48430,Yes
+PT-10033,female ,46,Flint,48503,Yes
+PT-10034,female ,58,Fenton,48430,No
+PT-10035,Male,68,Flint,48503,Yes
+PT-10036,Female,69,Burton,48509,Yes
+PT-10037,Female,40,Fenton,48430,No
+PT-10038,Male,48,Grand Blanc,48439,Yes
+PT-10039,Female,57,Grand Blanc,48439,No
+PT-10040,Female,47,Grand Blanc,48439,No
+PT-10041,Male,84,Burton,48509,No
+PT-10042,Female,61,Davison,48423,No
+PT-10043,Male,66,Grand Blanc,48439,Yes
+PT-10044,Female,65,Fenton,48430,No
+PT-10045,Male,75,Flint,48503,Yes
+PT-10046,Female,55,Flint,48503,No
+PT-10047,Male,26,Saginaw,48601,No
+PT-10048,Male,59,Flint,48503,No
+PT-10049,Female,38,Flint,48503,No
+PT-10050,female ,41,Grand Blanc,48439,No
+PT-10051,Male,63,Grand Blanc,48439,Yes
+PT-10052,Male,76,Flint,48503,No
+PT-10053,Male,52,Grand Blanc,48439,No
+PT-10054,Male,58,Burton,48509,No
+PT-10055,Male,86,Flint,48503,Yes
+PT-10056,Female,56,Burton,48509,No
+PT-10057,Female,95,Grand Blanc,48439,Yes
+PT-10058,Female,63,Flint,48503,Yes
+PT-10059,Female,16,Fenton,48430,Yes
+PT-10060,Female,67,Saginaw,48601,Yes
+PT-10061,Female,59,Grand Blanc,48439,No
+PT-10062,Male,77,Davison,48423,Yes
+PT-10063,Female,65,Burton,48509,Yes
+PT-10064,Female,49,Burton,48509,Yes
+PT-10065,Male,27,Burton,48509,No
+PT-10066,Female,47,Grand Blanc,48439,Yes
+PT-10067,Male,34,Grand Blanc,48439,No
+PT-10068,Female,40,Burton,48509,Yes
+PT-10069,MALE,63,Flint,48503,Yes
+PT-10070,Male,85,Saginaw,48601,No
+PT-10071,Female,59,Flint,48503,No
+PT-10072,Female,28,Grand Blanc,48439,No
+PT-10073,Male,60,Fenton,48430,No
+PT-10074,Male,75,Flint,48503,Yes
+PT-10075,Male,39,Burton,48509,No
+PT-10076,Male,49,Fenton,48430,Yes
+PT-10077,Female,52,Davison,48423,No
+PT-10078,Female,36,Davison,48423,No
+PT-10079,Female,64,Fenton,48430,No
+PT-10080,Male,49,Fenton,48430,Yes
+PT-10081,Male,60,Saginaw,48601,No
+PT-10082,Female,34,Flint,48503,No
+PT-10083,Female,43,Grand Blanc,48439,No
+PT-10084,Female,66,Flint,48503,Yes
+PT-10085,Female,44,Grand Blanc,48439,Yes
+PT-10086,Male,86,Fenton,48430,Yes
+PT-10087,Male,44,Burton,48509,No
+PT-10088,Male,56,Burton,48509,Yes
+PT-10089,Female,70,Grand Blanc,48439,No
+PT-10090,Female,23,Fenton,48430,No
+PT-10091,Male,16,Flint,48503,Yes
+PT-10092,Male,21,Fenton,48430,No
+PT-10093,Male,77,Burton,48509,Yes
+PT-10094,Male,40,Flint,48503,No
+PT-10095,Male,95,Grand Blanc,48439,Yes
+PT-10096,Male,40,Grand Blanc,48439,No
+PT-10097,Female,55,Davison,48423,No
+PT-10098,Female,82,Saginaw,48601,No
+PT-10099,Female,92,Burton,48509,Yes
+PT-10100,Female,93,Grand Blanc,48439,Yes
+PT-10101,Male,76,Flint,48503,Yes
+PT-10102,Female,72,Fenton,48430,No
+PT-10103,Male,63,Fenton,48430,No
+PT-10104,Male,67,Grand Blanc,48439,Yes
+PT-10105,Female,40,Grand Blanc,48439,No
+PT-10106,Female,35,Fenton,48430,Yes
+PT-10107,Male,51,Flint,48503,No
+PT-10108,Female,48,Flint,48503,Yes
+PT-10109,Female,42,Grand Blanc,48439,No
+PT-10110,Female,65,Burton,48509,Yes
+PT-10111,Female,71,Davison,48423,Yes
+PT-10112,Male,53,Saginaw,48601,No
+PT-10113,Male,81,Burton,48509,No
+PT-10114,Male,29,Burton,48509,No
+PT-10115,Male,48,Grand Blanc,48439,Yes
+PT-10116,Male,37,Burton,48509,No
+PT-10117,Female,14,Flint,48503,No
+PT-10118,Male,50,Burton,48509,No
+PT-10119,Male,49,Flint,48503,No
+PT-10120,Male,82,Flint,48503,No
+PT-10121,Male,64,Grand Blanc,48439,Yes
+PT-10122,Female,31,Flint,48503,Yes
+PT-10123,Female,89,Grand Blanc,48439,No
+PT-10124,Female,76,Grand Blanc,48439,No
+PT-10125,Female,63,Saginaw,48601,Yes
+PT-10126,Male,47,Flint,48503,Yes
+PT-10127,Male,32,Burton,48509,No
+PT-10128,Female,44,Davison,48423,No
+PT-10129,Male,73,Saginaw,48601,No
+PT-10130,Female,89,Burton,48509,Yes
+PT-10131,Female,82,Davison,48423,Yes
+PT-10132,Female,42,Flint,48503,No
+PT-10133,Female,29,Flint,48503,No
+PT-10134,female ,54,Flint,48503,No
+PT-10135,Female,16,Fenton,48430,Yes
+PT-10136,Male,58,Fenton,48430,No
+PT-10137,Male,49,Flint,48503,Yes
+PT-10138,Female,42,Grand Blanc,48439,No
+PT-10139,MALE,20,Burton,48509,No
+PT-10140,female ,62,Grand Blanc,48439,Yes
+PT-10141,Female,41,Burton,48509,No
+PT-10142,Male,28,Fenton,48430,Yes
+PT-10143,Female,1,Fenton,48430,No
+PT-10144,Female,51,Fenton,48430,No
+PT-10145,Female,87,Davison,48423,Yes
+PT-10146,Male,85,Flint,48503,Yes
+PT-10147,Male,42,Fenton,48430,No
+PT-10148,Female,39,Burton,48509,No
+PT-10149,Female,61,Grand Blanc,48439,No
+PT-10150,Male,32,Grand Blanc,48439,No
+PT-10151,Female,58,Flint,48503,Yes
+PT-10152,Female,67,Flint,48503,Yes
+PT-10153,Male,76,Burton,48509,Yes
+PT-10154,MALE,49,Davison,48423,Yes
+PT-10155,Female,47,Grand Blanc,48439,Yes
+PT-10156,Male,34,Grand Blanc,48439,No
+PT-10157,Male,35,Saginaw,48601,No
+PT-10158,Female,47,Grand Blanc,48439,Yes
+PT-10159,Male,59,Flint,48503,Yes
+PT-10160,Female,70,Burton,48509,Yes
+PT-10161,Male,35,Burton,48509,No
+PT-10162,Male,81,Grand Blanc,48439,Yes
+PT-10163,Male,46,Grand Blanc,48439,Yes
+PT-10164,Female,51,Grand Blanc,48439,Yes
+PT-10165,Male,37,Burton,48509,Yes
+PT-10166,Female,3,Burton,48509,Yes
+PT-10167,Female,69,Flint,48503,Yes
+PT-10168,Female,66,Burton,48509,Yes
+PT-10169,Male,46,Davison,48423,No
+PT-10170,Male,53,Grand Blanc,48439,No
+PT-10171,Female,62,Flint,48503,Yes
+PT-10172,Male,20,Fenton,48430,No
+PT-10173,Female,41,Flint,48503,No
+PT-10174,Male,67,Flint,48503,Yes
+PT-10175,Female,26,Burton,48509,No
+PT-10176,Male,57,Davison,48423,No
+PT-10177,Female,24,Davison,48423,No
+PT-10178,Male,61,Burton,48509,Yes
+PT-10179,Female,51,Fenton,48430,No
+PT-10180,Female,19,Flint,48503,No
+PT-10181,Female,75,Burton,48509,Yes
+PT-10182,Male,37,Flint,48503,No
+PT-10183,Male,35,Grand Blanc,48439,Yes
+PT-10184,Female,56,Fenton,48430,Yes
+PT-10185,Male,74,Burton,48509,Yes
+PT-10186,Male,31,Flint,48503,Yes
+PT-10187,Male,53,Saginaw,48601,No
+PT-10188,Male,60,Grand Blanc,48439,Yes
+PT-10189,Female,65,Flint,48503,Yes
+PT-10190,Female,55,Grand Blanc,48439,No
+PT-10191,Male,44,Fenton,48430,No
+PT-10192,Male,35,Fenton,48430,No
+PT-10193,Male,53,Flint,48503,No
+PT-10194,Female,30,Fenton,48430,No
+PT-10195,Female,1,Flint,48503,No
+PT-10196,Male,60,Fenton,48430,Yes
+PT-10197,Male,70,Flint,48503,Yes
+PT-10198,Male,4,Flint,48503,No
+PT-10199,Male,31,Saginaw,48601,No
+PT-10200,Male,64,Flint,48503,Yes
+PT-10201,Female,93,Grand Blanc,48439,Yes
+PT-10202,Female,52,Burton,48509,Yes
+PT-10203,Male,37,Saginaw,48601,Yes
+PT-10204,Male,48,Flint,48503,No
+PT-10205,Female,79,Grand Blanc,48439,No
+PT-10206,Female,39,Flint,48503,No
+PT-10207,Male,36,Burton,48509,No
+PT-10208,Female,42,Grand Blanc,48439,No
+PT-10209,Female,32,Fenton,48430,No
+PT-10210,Male,54,Saginaw,48601,No
+PT-10211,Male,84,Flint,48503,Yes
+PT-10212,Male,58,Flint,48503,Yes
+PT-10213,Female,46,Flint,48503,Yes
+PT-10214,Male,46,Grand Blanc,48439,Yes
+PT-10215,Female,20,Davison,48423,Yes
+PT-10216,Female,69,Flint,48503,Yes
+PT-10217,Male,50,Flint,48503,No
+PT-10218,Male,48,Fenton,48430,No
+PT-10219,Male,95,Flint,48503,No
+PT-10220,Male,57,Burton,48509,Yes
+PT-10221,Male,36,Grand Blanc,48439,No
+PT-10222,Female,43,Davison,48423,No
+PT-10223,Female,74,Saginaw,48601,Yes
+PT-10224,Female,54,Burton,48509,No
+PT-10225,Female,23,Saginaw,48601,Yes
+PT-10226,MALE,70,Grand Blanc,48439,Yes
+PT-10227,Female,38,Flint,48503,No
+PT-10228,Male,89,Burton,48509,Yes
+PT-10229,Male,73,Burton,48509,Yes
+PT-10230,Male,43,Flint,48503,No
+PT-10231,Male,77,Flint,48503,Yes
+PT-10232,Male,53,Grand Blanc,48439,No
+PT-10233,Male,69,Flint,48503,Yes
+PT-10234,Female,61,Grand Blanc,48439,Yes
+PT-10235,Male,35,Fenton,48430,No
+PT-10236,Female,39,Grand Blanc,48439,No
+PT-10237,Female,72,Grand Blanc,48439,Yes
+PT-10238,Male,45,Burton,48509,Yes
+PT-10239,Female,43,Burton,48509,No
+PT-10240,female ,32,Davison,48423,Yes
+PT-10241,female ,60,Burton,48509,No
+PT-10242,Male,93,Flint,48503,No
+PT-10243,Female,30,Davison,48423,No
+PT-10244,Female,52,Burton,48509,Yes
+PT-10245,Male,80,Grand Blanc,48439,No
+PT-10246,Female,50,Burton,48509,No
+PT-10247,female ,61,Davison,48423,Yes
+PT-10248,female ,30,Flint,48503,No
+PT-10249,Male,60,Flint,48503,No
+PT-10250,Female,48,Grand Blanc,48439,No
+PT-10251,Female,71,Grand Blanc,48439,No
+PT-10252,Male,75,Flint,48503,Yes
+PT-10253,Female,95,Burton,48509,No
+PT-10254,Female,63,Grand Blanc,48439,Yes
+PT-10255,Male,58,Saginaw,48601,Yes
+PT-10256,Male,55,Fenton,48430,No
+PT-10257,Male,44,Burton,48509,No
+PT-10258,Male,58,Davison,48423,Yes
+PT-10259,Female,46,Grand Blanc,48439,No
+PT-10260,Male,55,Flint,48503,Yes
+PT-10261,MALE,78,Burton,48509,Yes
+PT-10262,Female,31,Davison,48423,No
+PT-10263,Male,74,Fenton,48430,No
+PT-10264,Male,78,Flint,48503,No
+PT-10265,Male,49,Saginaw,48601,No
+PT-10266,Male,9,Grand Blanc,48439,No
+PT-10267,Male,39,Davison,48423,Yes
+PT-10268,Female,77,Saginaw,48601,Yes
+PT-10269,Female,51,Grand Blanc,48439,Yes
+PT-10270,Male,32,Fenton,48430,No
+PT-10271,Male,41,Grand Blanc,48439,Yes
+PT-10272,Male,68,Flint,48503,Yes
+PT-10273,Male,62,Burton,48509,No
+PT-10274,Male,47,Burton,48509,No
+PT-10275,Male,44,Saginaw,48601,No
+PT-10276,Male,44,Fenton,48430,Yes
+PT-10277,Male,33,Flint,48503,Yes
+PT-10278,Male,84,Davison,48423,No
+PT-10279,Male,45,Saginaw,48601,No
+PT-10280,Male,76,Grand Blanc,48439,Yes
+PT-10281,Female,82,Saginaw,48601,Yes
+PT-10282,Female,71,Grand Blanc,48439,Yes
+PT-10283,Female,43,Davison,48423,Yes
+PT-10284,Male,60,Flint,48503,No
+PT-10285,Female,51,Grand Blanc,48439,No
+PT-10286,Female,33,Flint,48503,No
+PT-10287,Male,58,Burton,48509,No
+PT-10288,Female,28,Flint,48503,No
+PT-10289,Male,75,Grand Blanc,48439,Yes
+PT-10290,Female,42,Burton,48509,No
+PT-10291,Female,56,Davison,48423,No
+PT-10292,Male,57,Flint,48503,No
+PT-10293,Female,46,Grand Blanc,48439,No
+PT-10294,Female,63,Flint,48503,Yes
+PT-10295,Male,42,Grand Blanc,48439,No
+PT-10296,Male,69,Davison,48423,Yes
+PT-10297,Female,25,Davison,48423,Yes
+PT-10298,Male,54,Burton,48509,No
+PT-10299,Female,90,Flint,48503,Yes
+PT-10300,Female,31,Davison,48423,No
+PT-10301,Male,38,Burton,48509,No
+PT-10302,Male,62,Davison,48423,Yes
+PT-10303,Male,55,Burton,48509,No
+PT-10304,Male,59,Fenton,48430,No
+PT-10305,MALE,61,Burton,48509,Yes
+PT-10306,Male,64,Flint,48503,Yes
+PT-10307,Female,74,Saginaw,48601,Yes
+PT-10308,Male,60,Burton,48509,No
+PT-10309,Female,47,Burton,48509,No
+PT-10310,Female,65,Flint,48503,No
+PT-10311,Female,89,Burton,48509,No
+PT-10312,Female,49,Burton,48509,Yes
+PT-10313,female ,32,Grand Blanc,48439,Yes
+PT-10314,Male,74,Grand Blanc,48439,Yes
+PT-10315,Male,49,Burton,48509,No
+PT-10316,Female,8,Fenton,48430,Yes
+PT-10317,Female,68,Burton,48509,Yes
+PT-10318,Female,41,Flint,48503,No
+PT-10319,Female,50,Fenton,48430,Yes
+PT-10320,Male,58,Grand Blanc,48439,No
+PT-10321,Male,55,Flint,48503,Yes
+PT-10322,Male,66,Grand Blanc,48439,Yes
+PT-10323,Female,43,Grand Blanc,48439,No
+PT-10324,female ,62,Grand Blanc,48439,Yes
+PT-10325,Male,46,Flint,48503,No
+PT-10326,Male,66,Grand Blanc,48439,Yes
+PT-10327,Male,64,Flint,48503,No
+PT-10328,Female,33,Burton,48509,No
+PT-10329,Female,73,Flint,48503,Yes
+PT-10330,Female,41,Flint,48503,No
+PT-10331,Male,68,Davison,48423,Yes
+PT-10332,Female,59,Grand Blanc,48439,No
+PT-10333,Female,88,Burton,48509,Yes
+PT-10334,Female,47,Grand Blanc,48439,Yes
+PT-10335,Female,45,Grand Blanc,48439,Yes
+PT-10336,Male,51,Burton,48509,No
+PT-10337,Male,45,Burton,48509,Yes
+PT-10338,Female,67,Davison,48423,Yes
+PT-10339,Female,19,Burton,48509,No
+PT-10340,Male,30,Saginaw,48601,No
+PT-10341,Female,30,Grand Blanc,48439,No
+PT-10342,Female,71,Grand Blanc,48439,Yes
+PT-10343,Female,86,Grand Blanc,48439,Yes
+PT-10344,Female,49,Grand Blanc,48439,No
+PT-10345,Male,48,Burton,48509,Yes
+PT-10346,Male,53,Burton,48509,No
+PT-10347,Female,75,Grand Blanc,48439,No
+PT-10348,Female,33,Saginaw,48601,Yes
+PT-10349,Male,56,Davison,48423,No
+PT-10350,Male,71,Flint,48503,Yes
+PT-10351,Male,62,Grand Blanc,48439,No
+PT-10352,Male,55,Grand Blanc,48439,No
+PT-10353,Female,72,Grand Blanc,48439,Yes
+PT-10354,Female,1,Grand Blanc,48439,No
+PT-10355,Male,65,Burton,48509,Yes
+PT-10356,Female,38,Flint,48503,Yes
+PT-10357,Male,15,Flint,48503,No
+PT-10358,female ,62,Saginaw,48601,Yes
+PT-10359,Male,79,Fenton,48430,No
+PT-10360,Female,49,Saginaw,48601,No
+PT-10361,Male,71,Grand Blanc,48439,Yes
+PT-10362,Female,84,Flint,48503,Yes
+PT-10363,Male,78,Burton,48509,Yes
+PT-10364,female ,84,Grand Blanc,48439,Yes
+PT-10365,Female,66,Grand Blanc,48439,Yes
+PT-10366,female ,53,Fenton,48430,No
+PT-10367,Male,19,Burton,48509,Yes
+PT-10368,Female,47,Flint,48503,No
+PT-10369,Female,35,Flint,48503,No
+PT-10370,Female,95,Flint,48503,Yes
+PT-10371,Female,48,Grand Blanc,48439,No
+PT-10372,Female,54,Flint,48503,No
+PT-10373,Male,63,Grand Blanc,48439,Yes
+PT-10374,Female,52,Grand Blanc,48439,No
+PT-10375,Female,85,Saginaw,48601,No
+PT-10376,Male,39,Burton,48509,No
+PT-10377,Female,55,Fenton,48430,No
+PT-10378,Male,37,Flint,48503,Yes
+PT-10379,Female,25,Flint,48503,No
+PT-10380,Female,39,Flint,48503,No
+PT-10381,Male,51,Grand Blanc,48439,Yes
+PT-10382,Male,43,Grand Blanc,48439,No
+PT-10383,Male,38,Davison,48423,No
+PT-10384,Male,23,Fenton,48430,No
+PT-10385,Male,50,Burton,48509,No
+PT-10386,Female,21,Flint,48503,Yes
+PT-10387,Female,67,Saginaw,48601,Yes
+PT-10388,Male,53,Grand Blanc,48439,No
+PT-10389,Male,22,Flint,48503,Yes
+PT-10390,MALE,45,Flint,48503,No
+PT-10391,Female,36,Fenton,48430,No
+PT-10392,Female,58,Saginaw,48601,No
+PT-10393,Male,78,Flint,48503,No
+PT-10394,Female,14,Davison,48423,No
+PT-10395,Male,54,Davison,48423,No
+PT-10396,Male,48,Flint,48503,Yes
+PT-10397,Female,65,Flint,48503,No
+PT-10398,Male,56,Flint,48503,No
+PT-10399,Male,36,Saginaw,48601,Yes
+PT-10400,Female,45,Grand Blanc,48439,No
+PT-10401,Male,36,Davison,48423,Yes
+PT-10402,Male,73,Flint,48503,No
+PT-10403,Male,52,Fenton,48430,Yes
+PT-10404,Female,90,Flint,48503,Yes
+PT-10405,Male,50,Burton,48509,Yes
+PT-10406,Female,37,Davison,48423,No
+PT-10407,Female,21,Davison,48423,No
+PT-10408,Male,15,Davison,48423,No
+PT-10409,Female,20,Grand Blanc,48439,No
+PT-10410,Female,57,Fenton,48430,No
+PT-10411,female ,62,Grand Blanc,48439,No
+PT-10412,female ,20,Flint,48503,No
+PT-10413,Male,69,Burton,48509,Yes
+PT-10414,Male,42,Flint,48503,No
+PT-10415,Female,54,Burton,48509,No
+PT-10416,Female,84,Saginaw,48601,Yes
+PT-10417,Female,69,Grand Blanc,48439,No
+PT-10418,Male,46,Fenton,48430,No
+PT-10419,Male,34,Flint,48503,Yes
+PT-10420,Male,8,Grand Blanc,48439,No
+PT-10421,Male,37,Grand Blanc,48439,No
+PT-10422,Female,47,Saginaw,48601,No
+PT-10423,Male,32,Davison,48423,No
+PT-10424,Female,49,Davison,48423,No
+PT-10425,Male,53,Saginaw,48601,No
+PT-10426,Female,47,Grand Blanc,48439,No
+PT-10427,Male,38,Flint,48503,No
+PT-10428,Female,55,Fenton,48430,No
+PT-10429,Female,60,Flint,48503,Yes
+PT-10430,Female,30,Flint,48503,No
+PT-10431,Male,80,Flint,48503,Yes
+PT-10432,Male,50,Burton,48509,No
+PT-10433,Female,52,Burton,48509,No
+PT-10434,Female,66,Grand Blanc,48439,No
+PT-10435,Male,56,Flint,48503,Yes
+PT-10436,Female,71,Burton,48509,No
+PT-10437,Male,57,Burton,48509,Yes
+PT-10438,Male,39,Grand Blanc,48439,No
+PT-10439,Female,59,Fenton,48430,No
+PT-10440,Female,29,Grand Blanc,48439,No
+PT-10441,MALE,54,Flint,48503,No
+PT-10442,Female,51,Fenton,48430,Yes
+PT-10443,Female,47,Burton,48509,No
+PT-10444,Male,49,Flint,48503,No
+PT-10445,female ,14,Fenton,48430,No
+PT-10446,MALE,41,Burton,48509,No
+PT-10447,Male,53,Davison,48423,No
+PT-10448,Female,55,Fenton,48430,No
+PT-10449,Female,31,Burton,48509,No
+PT-10450,Male,77,Flint,48503,Yes
+PT-10451,Male,34,Grand Blanc,48439,Yes
+PT-10452,Female,71,Flint,48503,No
+PT-10453,Male,60,Flint,48503,No
+PT-10454,Female,39,Burton,48509,No
+PT-10455,Male,87,Burton,48509,Yes
+PT-10456,Female,28,Flint,48503,No
+PT-10457,Female,70,Grand Blanc,48439,No
+PT-10458,Female,72,Flint,48503,Yes
+PT-10459,Female,38,Flint,48503,No
+PT-10460,Female,79,Fenton,48430,Yes
+PT-10461,Male,46,Grand Blanc,48439,No
+PT-10462,Male,57,Burton,48509,No
+PT-10463,Male,57,Saginaw,48601,No
+PT-10464,female ,49,Grand Blanc,48439,No
+PT-10465,Female,68,Flint,48503,Yes
+PT-10466,Female,67,Grand Blanc,48439,No
+PT-10467,Male,17,Burton,48509,No
+PT-10468,Female,78,Burton,48509,Yes
+PT-10469,female ,18,Flint,48503,No
+PT-10470,Female,72,Burton,48509,No
+PT-10471,female ,74,Davison,48423,Yes
+PT-10472,Female,30,Grand Blanc,48439,Yes
+PT-10473,Male,43,Grand Blanc,48439,No
+PT-10474,Male,29,Davison,48423,No
+PT-10475,MALE,47,Burton,48509,No
+PT-10476,Female,45,Davison,48423,Yes
+PT-10477,Male,67,Burton,48509,Yes
+PT-10478,female ,78,Davison,48423,Yes
+PT-10479,Male,79,Flint,48503,Yes
+PT-10480,Male,40,Fenton,48430,Yes
+PT-10481,Male,47,Saginaw,48601,No
+PT-10482,Female,18,Burton,48509,No
+PT-10483,Male,35,Grand Blanc,48439,Yes
+PT-10484,Male,71,Flint,48503,Yes
+PT-10485,Male,84,Grand Blanc,48439,No
+PT-10486,Female,27,Flint,48503,No
+PT-10487,Female,40,Flint,48503,No
+PT-10488,female ,51,Burton,48509,No
+PT-10489,Male,57,Burton,48509,Yes
+PT-10490,Female,35,Flint,48503,No
+PT-10491,Male,60,Burton,48509,No
+PT-10492,Female,42,Grand Blanc,48439,No
+PT-10493,Female,51,Grand Blanc,48439,No
+PT-10494,Female,62,Grand Blanc,48439,Yes
+PT-10495,Female,52,Burton,48509,No
+PT-10496,Male,43,Grand Blanc,48439,No
+PT-10497,Female,49,Flint,48503,No
+PT-10498,MALE,50,Flint,48503,No
+PT-10499,MALE,44,Davison,48423,Yes
+PT-10500,Male,46,Grand Blanc,48439,No
+PT-10501,Male,83,Burton,48509,No
+PT-10502,Female,63,Fenton,48430,Yes
+PT-10503,Male,46,Davison,48423,No
+PT-10504,Male,65,Saginaw,48601,Yes
+PT-10505,Female,45,Grand Blanc,48439,No
+PT-10506,Male,75,Grand Blanc,48439,Yes
+PT-10507,Male,59,Davison,48423,No
+PT-10508,female ,49,Flint,48503,No
+PT-10509,Male,60,Burton,48509,Yes
+PT-10510,Male,20,Fenton,48430,No
+PT-10511,Female,29,Fenton,48430,No
+PT-10512,Male,28,Saginaw,48601,No
+PT-10513,Male,54,Saginaw,48601,No
+PT-10514,Female,86,Fenton,48430,Yes
+PT-10515,Female,95,Flint,48503,Yes
+PT-10516,Female,64,Davison,48423,Yes
+PT-10517,Male,62,Grand Blanc,48439,Yes
+PT-10518,MALE,15,Flint,48503,No
+PT-10519,Female,41,Davison,48423,No
+PT-10520,Male,36,Flint,48503,Yes
+PT-10521,Female,39,Flint,48503,No
+PT-10522,female ,48,Grand Blanc,48439,No
+PT-10523,Male,42,Davison,48423,Yes
+PT-10524,Male,12,Burton,48509,No
+PT-10525,Female,66,Fenton,48430,Yes
+PT-10526,Female,30,Flint,48503,No
+PT-10527,Female,56,Fenton,48430,No
+PT-10528,Female,93,Fenton,48430,Yes
+PT-10529,Male,33,Flint,48503,No
+PT-10530,Male,1,Flint,48503,Yes
+PT-10531,MALE,46,Grand Blanc,48439,No
+PT-10532,MALE,74,Saginaw,48601,No
+PT-10533,Male,91,Burton,48509,No
+PT-10534,Male,27,Saginaw,48601,Yes
+PT-10535,female ,61,Flint,48503,Yes
+PT-10536,Male,42,Fenton,48430,Yes
+PT-10537,Female,49,Fenton,48430,No
+PT-10538,Female,95,Fenton,48430,Yes
+PT-10539,Female,21,Saginaw,48601,Yes
+PT-10540,female ,57,Flint,48503,Yes
+PT-10541,Male,61,Grand Blanc,48439,No
+PT-10542,Female,73,Fenton,48430,Yes
+PT-10543,Male,53,Fenton,48430,No
+PT-10544,Male,58,Burton,48509,No
+PT-10545,Female,44,Grand Blanc,48439,No
+PT-10546,Female,57,Burton,48509,No
+PT-10547,Male,45,Flint,48503,Yes
+PT-10548,Male,64,Flint,48503,No
+PT-10549,Male,44,Burton,48509,No
+PT-10550,Male,59,Fenton,48430,No
+PT-10551,Male,51,Flint,48503,No
+PT-10552,Male,74,Flint,48503,Yes
+PT-10553,Male,50,Flint,48503,Yes
+PT-10554,Male,16,Grand Blanc,48439,Yes
+PT-10555,Female,77,Fenton,48430,No
+PT-10556,Female,33,Davison,48423,No
+PT-10557,Female,38,Flint,48503,No
+PT-10558,Male,40,Fenton,48430,No
+PT-10559,Male,79,Davison,48423,No
+PT-10560,Male,9,Davison,48423,Yes
+PT-10561,Female,95,Grand Blanc,48439,Yes
+PT-10562,Female,73,Saginaw,48601,Yes
+PT-10563,Female,56,Flint,48503,Yes
+PT-10564,Female,50,Flint,48503,Yes
+PT-10565,Male,57,Grand Blanc,48439,No
+PT-10566,Female,62,Flint,48503,No
+PT-10567,Female,64,Grand Blanc,48439,Yes
+PT-10568,Male,63,Flint,48503,Yes
+PT-10569,Female,53,Flint,48503,No
+PT-10570,Male,48,Davison,48423,No
+PT-10571,Male,48,Davison,48423,No
+PT-10572,Female,48,Flint,48503,No
+PT-10573,Male,74,Davison,48423,Yes
+PT-10574,Male,63,Davison,48423,No
+PT-10575,female ,1,Fenton,48430,Yes
+PT-10576,Female,65,Grand Blanc,48439,Yes
+PT-10577,Male,55,Fenton,48430,No
+PT-10578,Male,51,Saginaw,48601,No
+PT-10579,Female,44,Fenton,48430,No
+PT-10580,Female,74,Flint,48503,No
+PT-10581,MALE,70,Burton,48509,No
+PT-10582,Male,36,Burton,48509,No
+PT-10583,Female,60,Burton,48509,No
+PT-10584,Male,32,Grand Blanc,48439,Yes
+PT-10585,Female,24,Flint,48503,No
+PT-10586,Female,39,Davison,48423,No
+PT-10587,Female,69,Davison,48423,Yes
+PT-10588,Female,71,Grand Blanc,48439,No
+PT-10589,Female,62,Saginaw,48601,Yes
+PT-10590,Female,66,Flint,48503,Yes
+PT-10591,Male,62,Fenton,48430,Yes
+PT-10592,Female,39,Fenton,48430,No
+PT-10593,Female,60,Davison,48423,Yes
+PT-10594,Male,68,Saginaw,48601,Yes
+PT-10595,Female,67,Flint,48503,Yes
+PT-10596,Male,75,Davison,48423,No
+PT-10597,Female,66,Grand Blanc,48439,Yes
+PT-10598,Female,59,Fenton,48430,No
+PT-10599,Female,73,Fenton,48430,Yes
+PT-10600,Female,51,Fenton,48430,Yes
+PT-10601,Female,34,Flint,48503,No
+PT-10602,Female,48,Davison,48423,No
+PT-10603,Female,37,Grand Blanc,48439,No
+PT-10604,Female,38,Grand Blanc,48439,No
+PT-10605,Female,49,Fenton,48430,No
+PT-10606,Female,36,Flint,48503,Yes
+PT-10607,Female,45,Davison,48423,No
+PT-10608,Male,14,Flint,48503,No
+PT-10609,Male,56,Grand Blanc,48439,No
+PT-10610,Female,52,Davison,48423,No
+PT-10611,Male,35,Burton,48509,No
+PT-10612,Male,65,Grand Blanc,48439,Yes
+PT-10613,Female,70,Fenton,48430,Yes
+PT-10614,Male,19,Burton,48509,Yes
+PT-10615,Male,36,Burton,48509,Yes
+PT-10616,Female,36,Flint,48503,No
+PT-10617,Female,33,Davison,48423,Yes
+PT-10618,Male,68,Davison,48423,No
+PT-10619,Male,48,Fenton,48430,Yes
+PT-10620,Female,46,Grand Blanc,48439,No
+PT-10621,Female,11,Davison,48423,No
+PT-10622,Female,64,Fenton,48430,No
+PT-10623,Male,27,Fenton,48430,No
+PT-10624,Male,53,Flint,48503,No
+PT-10625,Female,57,Davison,48423,Yes
+PT-10626,Female,79,Fenton,48430,Yes
+PT-10627,Male,25,Grand Blanc,48439,No
+PT-10628,Female,1,Flint,48503,No
+PT-10629,Female,55,Davison,48423,No
+PT-10630,Male,88,Grand Blanc,48439,Yes
+PT-10631,Male,76,Saginaw,48601,Yes
+PT-10632,Male,56,Fenton,48430,No
+PT-10633,Male,42,Burton,48509,Yes
+PT-10634,Female,68,Flint,48503,Yes
+PT-10635,Female,32,Flint,48503,No
+PT-10636,Male,61,Saginaw,48601,Yes
+PT-10637,Female,62,Flint,48503,Yes
+PT-10638,Female,73,Fenton,48430,Yes
+PT-10639,Female,95,Flint,48503,Yes
+PT-10640,Female,59,Grand Blanc,48439,No
+PT-10641,Female,41,Grand Blanc,48439,Yes
+PT-10642,Female,51,Burton,48509,Yes
+PT-10643,Female,16,Saginaw,48601,No
+PT-10644,Female,38,Flint,48503,No
+PT-10645,Male,43,Flint,48503,No
+PT-10646,Male,41,Flint,48503,Yes
+PT-10647,Male,55,Burton,48509,Yes
+PT-10648,Male,35,Flint,48503,No
+PT-10649,Male,74,Davison,48423,Yes
+PT-10650,Female,52,Burton,48509,No
+PT-10651,Male,51,Burton,48509,No
+PT-10652,Male,45,Grand Blanc,48439,Yes
+PT-10653,Male,55,Saginaw,48601,No
+PT-10654,Female,68,Flint,48503,Yes
+PT-10655,Female,34,Grand Blanc,48439,No
+PT-10656,Female,38,Fenton,48430,No
+PT-10657,Female,45,Burton,48509,Yes
+PT-10658,Male,25,Flint,48503,Yes
+PT-10659,Male,35,Flint,48503,Yes
+PT-10660,Female,42,Fenton,48430,Yes
+PT-10661,MALE,69,Grand Blanc,48439,No
+PT-10662,Male,57,Davison,48423,No
+PT-10663,Female,55,Burton,48509,No
+PT-10664,Female,69,Flint,48503,Yes
+PT-10665,Female,49,Flint,48503,No
+PT-10666,Female,59,Flint,48503,Yes
+PT-10667,Female,49,Fenton,48430,No
+PT-10668,Female,57,Burton,48509,No
+PT-10669,Female,40,Flint,48503,No
+PT-10670,Female,3,Burton,48509,No
+PT-10671,Male,49,Saginaw,48601,No
+PT-10672,Female,80,Flint,48503,No
+PT-10673,Male,70,Saginaw,48601,Yes
+PT-10674,Female,71,Flint,48503,Yes
+PT-10675,MALE,76,Grand Blanc,48439,Yes
+PT-10676,Female,53,Grand Blanc,48439,Yes
+PT-10677,Female,55,Flint,48503,No
+PT-10678,female ,39,Grand Blanc,48439,Yes
+PT-10679,Male,45,Grand Blanc,48439,No
+PT-10680,Male,64,Saginaw,48601,Yes
+PT-10681,Female,76,Davison,48423,No
+PT-10682,Female,49,Fenton,48430,No
+PT-10683,Male,42,Grand Blanc,48439,No
+PT-10684,Male,52,Grand Blanc,48439,No
+PT-10685,Male,64,Grand Blanc,48439,No
+PT-10686,Male,23,Fenton,48430,No
+PT-10687,Female,6,Saginaw,48601,No
+PT-10688,Male,40,Flint,48503,No
+PT-10689,Female,27,Grand Blanc,48439,No
+PT-10690,Female,41,Burton,48509,No
+PT-10691,Female,49,Flint,48503,No
+PT-10692,Male,42,Flint,48503,No
+PT-10693,Female,81,Burton,48509,Yes
+PT-10694,Female,58,Fenton,48430,No
+PT-10695,Male,58,Grand Blanc,48439,No
+PT-10696,Female,64,Grand Blanc,48439,No
+PT-10697,Male,29,Saginaw,48601,No
+PT-10698,Female,72,Flint,48503,Yes
+PT-10699,Male,50,Grand Blanc,48439,No
+PT-10700,Male,65,Grand Blanc,48439,Yes
+PT-10701,Female,30,Grand Blanc,48439,Yes
+PT-10702,Female,20,Flint,48503,No
+PT-10703,Female,68,Davison,48423,Yes
+PT-10704,Female,59,Flint,48503,No
+PT-10705,MALE,33,Flint,48503,Yes
+PT-10706,Female,34,Fenton,48430,No
+PT-10707,Male,74,Burton,48509,Yes
+PT-10708,Female,28,Davison,48423,Yes
+PT-10709,Male,84,Davison,48423,No
+PT-10710,Male,33,Grand Blanc,48439,No
+PT-10711,Male,64,Fenton,48430,Yes
+PT-10712,Female,45,Flint,48503,Yes
+PT-10713,Female,64,Saginaw,48601,No
+PT-10714,Female,41,Flint,48503,No
+PT-10715,Male,48,Saginaw,48601,Yes
+PT-10716,Male,52,Fenton,48430,Yes
+PT-10717,female ,31,Flint,48503,No
+PT-10718,Female,66,Burton,48509,Yes
+PT-10719,Male,41,Saginaw,48601,No
+PT-10720,Male,47,Davison,48423,No
+PT-10721,Female,32,Grand Blanc,48439,No
+PT-10722,Female,1,Fenton,48430,No
+PT-10723,Male,48,Flint,48503,Yes
+PT-10724,Male,95,Grand Blanc,48439,Yes
+PT-10725,Male,67,Flint,48503,Yes
+PT-10726,Female,51,Flint,48503,No
+PT-10727,Male,46,Davison,48423,No
+PT-10728,Female,52,Flint,48503,No
+PT-10729,Female,62,Davison,48423,No
+PT-10730,Female,28,Grand Blanc,48439,Yes
+PT-10731,Male,74,Flint,48503,Yes
+PT-10732,Male,66,Flint,48503,Yes
+PT-10733,Male,66,Flint,48503,Yes
+PT-10734,Female,60,Grand Blanc,48439,No
+PT-10735,Male,52,Grand Blanc,48439,Yes
+PT-10736,Female,65,Burton,48509,No
+PT-10737,Male,63,Flint,48503,Yes
+PT-10738,Female,44,Flint,48503,No
+PT-10739,Female,40,Flint,48503,No
+PT-10740,Female,54,Davison,48423,No
+PT-10741,Female,82,Davison,48423,Yes
+PT-10742,Male,27,Flint,48503,No
+PT-10743,Male,22,Flint,48503,Yes
+PT-10744,Female,55,Grand Blanc,48439,No
+PT-10745,Male,53,Saginaw,48601,Yes
+PT-10746,Female,55,Grand Blanc,48439,No
+PT-10747,Male,56,Flint,48503,No
+PT-10748,Male,47,Flint,48503,No
+PT-10749,Male,81,Flint,48503,Yes
+PT-10750,Female,19,Grand Blanc,48439,No
+PT-10751,Male,35,Fenton,48430,No
+PT-10752,Male,49,Grand Blanc,48439,No
+PT-10753,Female,19,Burton,48509,No
+PT-10754,Female,48,Grand Blanc,48439,No
+PT-10755,Male,85,Grand Blanc,48439,Yes
+PT-10756,Male,52,Davison,48423,No
+PT-10757,Male,56,Grand Blanc,48439,No
+PT-10758,Male,26,Davison,48423,No
+PT-10759,Male,39,Burton,48509,Yes
+PT-10760,Female,44,Grand Blanc,48439,Yes
+PT-10761,Female,45,Saginaw,48601,Yes
+PT-10762,Female,77,Flint,48503,No
+PT-10763,Male,63,Davison,48423,Yes
+PT-10764,Female,29,Grand Blanc,48439,No
+PT-10765,Male,56,Davison,48423,No
+PT-10766,Male,61,Grand Blanc,48439,Yes
+PT-10767,Male,74,Burton,48509,Yes
+PT-10768,Female,83,Fenton,48430,Yes
+PT-10769,Male,31,Saginaw,48601,Yes
+PT-10770,Female,35,Davison,48423,No
+PT-10771,Male,26,Davison,48423,No
+PT-10772,Female,47,Davison,48423,No
+PT-10773,Female,61,Grand Blanc,48439,No
+PT-10774,Male,71,Flint,48503,Yes
+PT-10775,Female,50,Flint,48503,No
+PT-10776,Female,45,Flint,48503,Yes
+PT-10777,Male,55,Flint,48503,Yes
+PT-10778,Male,35,Burton,48509,Yes
+PT-10779,Male,93,Grand Blanc,48439,Yes
+PT-10780,Male,19,Fenton,48430,Yes
+PT-10781,Male,55,Grand Blanc,48439,No
+PT-10782,Female,92,Flint,48503,Yes
+PT-10783,Female,52,Burton,48509,Yes
+PT-10784,Female,48,Davison,48423,Yes
+PT-10785,Male,44,Fenton,48430,No
+PT-10786,Male,48,Burton,48509,Yes
+PT-10787,Female,79,Grand Blanc,48439,Yes
+PT-10788,Female,7,Burton,48509,No
+PT-10789,female ,82,Grand Blanc,48439,Yes
+PT-10790,Female,23,Flint,48503,No
+PT-10791,Male,46,Flint,48503,Yes
+PT-10792,Male,43,Grand Blanc,48439,No
+PT-10793,Male,63,Flint,48503,Yes
+PT-10794,Female,20,Saginaw,48601,No
+PT-10795,Male,61,Saginaw,48601,No
+PT-10796,Male,92,Flint,48503,Yes
+PT-10797,Male,24,Grand Blanc,48439,No
+PT-10798,Male,55,Grand Blanc,48439,Yes
+PT-10799,Male,38,Flint,48503,No
+PT-10800,Male,60,Saginaw,48601,No
+PT-10801,Female,52,Grand Blanc,48439,No
+PT-10802,Male,39,Fenton,48430,Yes
+PT-10803,Male,61,Grand Blanc,48439,No
+PT-10804,Female,88,Saginaw,48601,Yes
+PT-10805,Male,48,Flint,48503,Yes
+PT-10806,Male,66,Fenton,48430,Yes
+PT-10807,Male,26,Flint,48503,No
+PT-10808,Female,32,Burton,48509,No
+PT-10809,Female,61,Grand Blanc,48439,Yes
+PT-10810,MALE,81,Grand Blanc,48439,Yes
+PT-10811,Male,59,Saginaw,48601,No
+PT-10812,Female,45,Saginaw,48601,No
+PT-10813,Male,51,Davison,48423,No
+PT-10814,Male,26,Burton,48509,No
+PT-10815,Male,64,Davison,48423,Yes
+PT-10816,Male,69,Grand Blanc,48439,Yes
+PT-10817,Female,42,Flint,48503,No
+PT-10818,Female,42,Flint,48503,No
+PT-10819,Female,57,Burton,48509,No
+PT-10820,Male,43,Flint,48503,No
+PT-10821,Female,50,Grand Blanc,48439,No
+PT-10822,Female,93,Burton,48509,Yes
+PT-10823,Female,47,Davison,48423,Yes
+PT-10824,Male,44,Flint,48503,Yes
+PT-10825,Male,39,Grand Blanc,48439,No
+PT-10826,Female,66,Grand Blanc,48439,Yes
+PT-10827,Female,48,Flint,48503,Yes
+PT-10828,Male,39,Flint,48503,No
+PT-10829,Female,78,Burton,48509,No
+PT-10830,Female,80,Burton,48509,Yes
+PT-10831,Female,39,Fenton,48430,No
+PT-10832,Female,14,Flint,48503,No
+PT-10833,Female,72,Davison,48423,Yes
+PT-10834,Male,38,Grand Blanc,48439,Yes
+PT-10835,Female,67,Flint,48503,Yes
+PT-10836,Male,12,Davison,48423,No
+PT-10837,Female,69,Grand Blanc,48439,Yes
+PT-10838,Male,27,Grand Blanc,48439,No
+PT-10839,Male,66,Davison,48423,Yes
+PT-10840,Female,52,Flint,48503,Yes
+PT-10841,Male,32,Fenton,48430,No
+PT-10842,Female,43,Grand Blanc,48439,Yes
+PT-10843,female ,65,Fenton,48430,Yes
+PT-10844,Female,54,Flint,48503,No
+PT-10845,Female,63,Grand Blanc,48439,Yes
+PT-10846,Female,91,Burton,48509,No
+PT-10847,MALE,20,Flint,48503,No
+PT-10848,Male,84,Flint,48503,Yes
+PT-10849,Male,54,Grand Blanc,48439,No
+PT-10850,Female,34,Grand Blanc,48439,No
+PT-10851,Male,25,Flint,48503,No
+PT-10852,Female,48,Grand Blanc,48439,Yes
+PT-10853,Male,70,Saginaw,48601,Yes
+PT-10854,Female,49,Grand Blanc,48439,No
+PT-10855,Female,82,Flint,48503,No
+PT-10856,Female,22,Grand Blanc,48439,No
+PT-10857,Female,51,Flint,48503,No
+PT-10858,Male,26,Saginaw,48601,Yes
+PT-10859,Female,59,Grand Blanc,48439,No
+PT-10860,Male,69,Saginaw,48601,No
+PT-10861,Female,43,Grand Blanc,48439,No
+PT-10862,Male,1,Fenton,48430,No
+PT-10863,Female,55,Burton,48509,No
+PT-10864,Female,60,Davison,48423,Yes
+PT-10865,Male,60,Burton,48509,No
+PT-10866,Female,76,Burton,48509,No
+PT-10867,Female,30,Grand Blanc,48439,No
+PT-10868,Male,65,Grand Blanc,48439,No
+PT-10869,female ,75,Saginaw,48601,Yes
+PT-10870,Female,16,Flint,48503,No
+PT-10871,Female,58,Flint,48503,No
+PT-10872,Male,41,Fenton,48430,No
+PT-10873,Female,50,Flint,48503,No
+PT-10874,Female,58,Saginaw,48601,No
+PT-10875,Female,42,Fenton,48430,No
+PT-10876,Male,38,Burton,48509,Yes
+PT-10877,Male,52,Davison,48423,No
+PT-10878,Female,30,Grand Blanc,48439,No
+PT-10879,Female,30,Flint,48503,Yes
+PT-10880,Female,65,Flint,48503,Yes
+PT-10881,Male,29,Flint,48503,No
+PT-10882,Female,65,Fenton,48430,No
+PT-10883,Female,61,Saginaw,48601,No
+PT-10884,Male,17,Flint,48503,No
+PT-10885,Female,38,Flint,48503,Yes
+PT-10886,Male,75,Saginaw,48601,No
+PT-10887,Female,32,Flint,48503,No
+PT-10888,Female,42,Flint,48503,No
+PT-10889,Female,61,Flint,48503,Yes
+PT-10890,Male,67,Davison,48423,No
+PT-10891,Male,46,Burton,48509,No
+PT-10892,Male,40,Fenton,48430,No
+PT-10893,Female,80,Davison,48423,No
+PT-10894,Male,86,Flint,48503,Yes
+PT-10895,Female,71,Flint,48503,Yes
+PT-10896,Female,53,Davison,48423,No
+PT-10897,Male,35,Flint,48503,No
+PT-10898,Female,35,Davison,48423,No
+PT-10899,Female,62,Saginaw,48601,No
+PT-10900,Female,60,Burton,48509,No
+PT-10901,Female,80,Fenton,48430,Yes
+PT-10902,Female,65,Davison,48423,No
+PT-10903,Male,21,Davison,48423,Yes
+PT-10904,Female,73,Flint,48503,Yes
+PT-10905,Male,32,Grand Blanc,48439,Yes
+PT-10906,Male,44,Flint,48503,No
+PT-10907,Female,57,Fenton,48430,No
+PT-10908,Female,91,Flint,48503,Yes
+PT-10909,Female,95,Fenton,48430,Yes
+PT-10910,Male,64,Flint,48503,No
+PT-10911,Female,48,Burton,48509,No
+PT-10912,Male,62,Grand Blanc,48439,No
+PT-10913,Female,69,Fenton,48430,Yes
+PT-10914,Male,45,Burton,48509,Yes
+PT-10915,Female,87,Grand Blanc,48439,Yes
+PT-10916,Female,56,Flint,48503,No
+PT-10917,female ,61,Fenton,48430,Yes
+PT-10918,Male,65,Flint,48503,No
+PT-10919,Female,60,Grand Blanc,48439,No
+PT-10920,Male,68,Saginaw,48601,No
+PT-10921,Male,39,Fenton,48430,No
+PT-10922,Male,40,Saginaw,48601,No
+PT-10923,Male,29,Flint,48503,No
+PT-10924,Female,60,Flint,48503,No
+PT-10925,Female,67,Davison,48423,No
+PT-10926,Female,61,Burton,48509,Yes
+PT-10927,Male,85,Fenton,48430,Yes
+PT-10928,Male,51,Flint,48503,No
+PT-10929,Female,65,Flint,48503,Yes
+PT-10930,Female,30,Grand Blanc,48439,No
+PT-10931,Male,44,Grand Blanc,48439,Yes
+PT-10932,MALE,65,Grand Blanc,48439,No
+PT-10933,Male,68,Grand Blanc,48439,Yes
+PT-10934,Female,46,Saginaw,48601,No
+PT-10935,Female,50,Flint,48503,No
+PT-10936,Female,21,Fenton,48430,No
+PT-10937,Male,44,Davison,48423,Yes
+PT-10938,Female,69,Burton,48509,No
+PT-10939,Male,63,Grand Blanc,48439,No
+PT-10940,Female,62,Fenton,48430,No
+PT-10941,Male,52,Burton,48509,No
+PT-10942,Male,52,Fenton,48430,No
+PT-10943,Male,38,Fenton,48430,No
+PT-10944,Female,65,Saginaw,48601,No
+PT-10945,Female,60,Burton,48509,Yes
+PT-10946,Female,61,Flint,48503,Yes
+PT-10947,Male,41,Burton,48509,No
+PT-10948,Male,8,Grand Blanc,48439,No
+PT-10949,Male,73,Davison,48423,Yes
+PT-10950,Male,42,Grand Blanc,48439,No
+PT-10951,Male,34,Flint,48503,No
+PT-10952,Female,65,Davison,48423,Yes
+PT-10953,Male,44,Burton,48509,No
+PT-10954,Female,73,Flint,48503,Yes
+PT-10955,Female,64,Flint,48503,Yes
+PT-10956,Male,65,Davison,48423,Yes
+PT-10957,Female,24,Flint,48503,Yes
+PT-10958,Female,76,Davison,48423,Yes
+PT-10959,Male,57,Grand Blanc,48439,No
+PT-10960,Female,44,Fenton,48430,No
+PT-10961,Male,54,Davison,48423,Yes
+PT-10962,Female,16,Grand Blanc,48439,No
+PT-10963,Female,60,Flint,48503,No
+PT-10964,Female,31,Grand Blanc,48439,No
+PT-10965,Female,24,Fenton,48430,No
+PT-10966,Male,21,Burton,48509,No
+PT-10967,Female,74,Burton,48509,No
+PT-10968,Male,39,Grand Blanc,48439,Yes
+PT-10969,Female,82,Grand Blanc,48439,Yes
+PT-10970,Male,41,Grand Blanc,48439,No
+PT-10971,Male,17,Flint,48503,Yes
+PT-10972,Male,29,Burton,48509,Yes
+PT-10973,Female,76,Davison,48423,No
+PT-10974,Female,48,Fenton,48430,No
+PT-10975,Female,41,Flint,48503,Yes
+PT-10976,Male,55,Saginaw,48601,No
+PT-10977,Female,62,Fenton,48430,No
+PT-10978,Male,74,Saginaw,48601,Yes
+PT-10979,Male,80,Burton,48509,No
+PT-10980,Female,44,Flint,48503,No
+PT-10981,Male,25,Grand Blanc,48439,No
+PT-10982,Female,43,Fenton,48430,No
+PT-10983,Female,57,Grand Blanc,48439,No
+PT-10984,Male,32,Flint,48503,No
+PT-10985,Male,32,Burton,48509,Yes
+PT-10986,Male,58,Burton,48509,Yes
+PT-10987,Female,51,Burton,48509,No
+PT-10988,Female,52,Grand Blanc,48439,No
+PT-10989,Male,36,Flint,48503,No
+PT-10990,Male,47,Burton,48509,No
+PT-10991,Male,33,Saginaw,48601,No
+PT-10992,Female,69,Fenton,48430,Yes
+PT-10993,Male,72,Saginaw,48601,No
+PT-10994,Female,15,Fenton,48430,No
+PT-10995,Female,33,Burton,48509,No
+PT-10996,Male,22,Grand Blanc,48439,No
+PT-10997,Female,38,Fenton,48430,No
+PT-10998,female ,50,Burton,48509,No
+PT-10999,Female,23,Burton,48509,No
+PT-11000,Female,33,Flint,48503,No
+PT-11001,Male,31,Burton,48509,Yes
+PT-11002,Male,56,Flint,48503,No
+PT-11003,Male,53,Burton,48509,Yes
+PT-11004,Male,37,Grand Blanc,48439,Yes
+PT-11005,Male,55,Davison,48423,No
+PT-11006,Male,41,Grand Blanc,48439,Yes
+PT-11007,Male,46,Grand Blanc,48439,No
+PT-11008,Female,85,Flint,48503,Yes
+PT-11009,Male,78,Fenton,48430,Yes
+PT-11010,Female,26,Flint,48503,No
+PT-11011,MALE,68,Flint,48503,Yes
+PT-11012,female ,68,Burton,48509,No
+PT-11013,Female,29,Flint,48503,No
+PT-11014,Male,68,Saginaw,48601,Yes
+PT-11015,Male,82,Saginaw,48601,No
+PT-11016,Female,29,Burton,48509,Yes
+PT-11017,Male,33,Flint,48503,No
+PT-11018,Male,72,Fenton,48430,Yes
+PT-11019,Female,57,Grand Blanc,48439,No
+PT-11020,Male,63,Flint,48503,Yes
+PT-11021,Female,58,Flint,48503,Yes
+PT-11022,Male,59,Saginaw,48601,No
+PT-11023,MALE,25,Grand Blanc,48439,No
+PT-11024,female ,72,Burton,48509,Yes
+PT-11025,Female,75,Fenton,48430,Yes
+PT-11026,Male,47,Flint,48503,No
+PT-11027,Male,51,Grand Blanc,48439,Yes
+PT-11028,Female,21,Saginaw,48601,Yes
+PT-11029,Male,62,Burton,48509,Yes
+PT-11030,Female,63,Burton,48509,Yes
+PT-11031,Male,50,Flint,48503,No
+PT-11032,Female,74,Flint,48503,No
+PT-11033,Female,45,Flint,48503,Yes
+PT-11034,Female,63,Grand Blanc,48439,No
+PT-11035,Male,31,Grand Blanc,48439,No
+PT-11036,Female,51,Davison,48423,Yes
+PT-11037,Male,48,Flint,48503,No
+PT-11038,Female,56,Grand Blanc,48439,No
+PT-11039,Female,44,Burton,48509,No
+PT-11040,Male,49,Fenton,48430,No
+PT-11041,Male,68,Grand Blanc,48439,Yes
+PT-11042,Female,43,Burton,48509,Yes
+PT-11043,Male,19,Grand Blanc,48439,Yes
+PT-11044,Male,86,Grand Blanc,48439,Yes
+PT-11045,Male,79,Grand Blanc,48439,No
+PT-11046,Female,26,Davison,48423,No
+PT-11047,Female,65,Grand Blanc,48439,Yes
+PT-11048,Male,41,Grand Blanc,48439,No
+PT-11049,Female,57,Flint,48503,No
+PT-11050,Male,57,Davison,48423,No
+PT-11051,Male,47,Flint,48503,No
+PT-11052,Male,36,Flint,48503,No
+PT-11053,Male,38,Grand Blanc,48439,No
+PT-11054,MALE,33,Flint,48503,No
+PT-11055,Female,35,Burton,48509,No
+PT-11056,Male,50,Burton,48509,No
+PT-11057,Female,37,Flint,48503,Yes
+PT-11058,Female,65,Flint,48503,Yes
+PT-11059,Male,81,Grand Blanc,48439,Yes
+PT-11060,Male,40,Flint,48503,No
+PT-11061,MALE,56,Grand Blanc,48439,No
+PT-11062,Male,61,Fenton,48430,No
+PT-11063,Female,61,Saginaw,48601,Yes
+PT-11064,Female,53,Saginaw,48601,No
+PT-11065,Male,66,Davison,48423,No
+PT-11066,Female,61,Burton,48509,Yes
+PT-11067,Female,27,Fenton,48430,No
+PT-11068,Female,69,Flint,48503,Yes
+PT-11069,Female,69,Burton,48509,Yes
+PT-11070,Female,36,Flint,48503,No
+PT-11071,Female,52,Flint,48503,No
+PT-11072,Female,65,Fenton,48430,Yes
+PT-11073,Female,47,Flint,48503,No
+PT-11074,MALE,73,Flint,48503,No
+PT-11075,Female,95,Saginaw,48601,Yes
+PT-11076,Female,36,Grand Blanc,48439,Yes
+PT-11077,Male,24,Flint,48503,No
+PT-11078,Female,58,Saginaw,48601,No
+PT-11079,female ,66,Burton,48509,Yes
+PT-11080,Male,47,Burton,48509,No
+PT-11081,Female,81,Flint,48503,Yes
+PT-11082,Female,25,Flint,48503,No
+PT-11083,Male,65,Davison,48423,Yes
+PT-11084,female ,39,Burton,48509,Yes
+PT-11085,Female,86,Burton,48509,Yes
+PT-11086,Male,91,Grand Blanc,48439,Yes
+PT-11087,Female,36,Grand Blanc,48439,No
+PT-11088,MALE,41,Saginaw,48601,No
+PT-11089,Female,69,Flint,48503,Yes
+PT-11090,female ,44,Burton,48509,No
+PT-11091,Male,51,Grand Blanc,48439,Yes
+PT-11092,Male,52,Fenton,48430,Yes
+PT-11093,Male,13,Saginaw,48601,No
+PT-11094,Female,51,Burton,48509,No
+PT-11095,Female,38,Grand Blanc,48439,No
+PT-11096,Female,42,Burton,48509,No
+PT-11097,Female,80,Fenton,48430,Yes
+PT-11098,Male,26,Flint,48503,No
+PT-11099,Female,68,Davison,48423,No
+PT-11100,Female,46,Burton,48509,Yes
+PT-11101,female ,46,Davison,48423,Yes
+PT-11102,Male,67,Burton,48509,No
+PT-11103,Male,58,Grand Blanc,48439,Yes
+PT-11104,MALE,63,Flint,48503,No
+PT-11105,Female,71,Grand Blanc,48439,Yes
+PT-11106,Female,45,Davison,48423,No
+PT-11107,Male,39,Fenton,48430,Yes
+PT-11108,Male,30,Fenton,48430,No
+PT-11109,Female,35,Flint,48503,No
+PT-11110,Male,95,Grand Blanc,48439,Yes
+PT-11111,Female,76,Fenton,48430,No
+PT-11112,Female,24,Flint,48503,Yes
+PT-11113,Male,25,Flint,48503,No
+PT-11114,Male,61,Burton,48509,Yes
+PT-11115,Male,62,Grand Blanc,48439,Yes
+PT-11116,Female,62,Flint,48503,No
+PT-11117,Male,46,Flint,48503,No
+PT-11118,Female,49,Grand Blanc,48439,Yes
+PT-11119,Female,58,Saginaw,48601,No
+PT-11120,Male,53,Grand Blanc,48439,No
+PT-11121,female ,7,Grand Blanc,48439,Yes
+PT-11122,Male,47,Grand Blanc,48439,No
+PT-11123,Male,34,Fenton,48430,Yes
+PT-11124,Male,55,Flint,48503,No
+PT-11125,Male,95,Burton,48509,Yes
+PT-11126,Female,59,Grand Blanc,48439,No
+PT-11127,Female,45,Grand Blanc,48439,No
+PT-11128,Female,70,Flint,48503,Yes
+PT-11129,Female,61,Davison,48423,Yes
+PT-11130,Male,60,Davison,48423,No
+PT-11131,Male,64,Grand Blanc,48439,No
+PT-11132,Female,93,Burton,48509,No
+PT-11133,Female,29,Saginaw,48601,No
+PT-11134,Male,61,Flint,48503,Yes
+PT-11135,Female,33,Davison,48423,No
+PT-11136,Male,63,Grand Blanc,48439,No
+PT-11137,Male,33,Saginaw,48601,No
+PT-11138,Male,43,Fenton,48430,No
+PT-11139,Male,46,Saginaw,48601,No
+PT-11140,Male,71,Fenton,48430,Yes
+PT-11141,Female,70,Flint,48503,Yes
+PT-11142,Male,27,Saginaw,48601,Yes
+PT-11143,Male,53,Flint,48503,No
+PT-11144,Female,37,Flint,48503,No
+PT-11145,Male,26,Fenton,48430,Yes
+PT-11146,Male,47,Fenton,48430,Yes
+PT-11147,Male,45,Saginaw,48601,No
+PT-11148,Male,95,Grand Blanc,48439,No
+PT-11149,Male,60,Davison,48423,No
+PT-11150,Male,24,Fenton,48430,Yes
+PT-11151,Male,40,Grand Blanc,48439,No
+PT-11152,Male,72,Flint,48503,Yes
+PT-11153,Male,93,Flint,48503,Yes
+PT-11154,Male,20,Flint,48503,No
+PT-11155,Male,14,Saginaw,48601,No
+PT-11156,Female,89,Burton,48509,No
+PT-11157,Male,59,Fenton,48430,No
+PT-11158,Male,34,Saginaw,48601,No
+PT-11159,Female,62,Flint,48503,Yes
+PT-11160,Male,1,Davison,48423,No
+PT-11161,Female,52,Flint,48503,No
+PT-11162,Female,58,Davison,48423,Yes
+PT-11163,Male,70,Grand Blanc,48439,Yes
+PT-11164,Female,31,Saginaw,48601,Yes
+PT-11165,Male,53,Grand Blanc,48439,No
+PT-11166,Male,33,Flint,48503,No
+PT-11167,Male,57,Fenton,48430,No
+PT-11168,Female,34,Flint,48503,No
+PT-11169,Female,43,Burton,48509,No
+PT-11170,Male,32,Flint,48503,No
+PT-11171,MALE,65,Fenton,48430,Yes
+PT-11172,Male,69,Flint,48503,Yes
+PT-11173,Female,47,Grand Blanc,48439,No
+PT-11174,Male,52,Flint,48503,Yes
+PT-11175,Male,23,Flint,48503,No
+PT-11176,Male,46,Grand Blanc,48439,Yes
+PT-11177,Female,50,Flint,48503,Yes
+PT-11178,Male,95,Flint,48503,Yes
+PT-11179,Male,29,Grand Blanc,48439,No
+PT-11180,female ,81,Burton,48509,Yes
+PT-11181,Female,71,Davison,48423,No
+PT-11182,Male,57,Grand Blanc,48439,No
+PT-11183,Male,87,Burton,48509,Yes
+PT-11184,Female,59,Fenton,48430,No
+PT-11185,Male,59,Flint,48503,No
+PT-11186,Male,50,Fenton,48430,No
+PT-11187,Female,76,Flint,48503,Yes
+PT-11188,Female,73,Burton,48509,Yes
+PT-11189,Male,39,Grand Blanc,48439,Yes
+PT-11190,Female,25,Fenton,48430,No
+PT-11191,Male,47,Fenton,48430,No
+PT-11192,Female,35,Grand Blanc,48439,No
+PT-11193,Male,50,Flint,48503,Yes
+PT-11194,Female,76,Saginaw,48601,No
+PT-11195,Male,42,Flint,48503,No
+PT-11196,MALE,51,Burton,48509,Yes
+PT-11197,female ,53,Davison,48423,No
+PT-11198,Male,68,Fenton,48430,No
+PT-11199,Female,7,Burton,48509,No
+PT-11200,Male,39,Davison,48423,No
+PT-11201,Female,56,Davison,48423,No
+PT-11202,Female,76,Flint,48503,Yes
+PT-11203,Female,42,Flint,48503,Yes
+PT-11204,Male,14,Flint,48503,No
+PT-11205,Male,64,Saginaw,48601,Yes
+PT-11206,Male,39,Fenton,48430,Yes
+PT-11207,Female,28,Grand Blanc,48439,No
+PT-11208,Female,39,Davison,48423,No
+PT-11209,MALE,48,Flint,48503,Yes
+PT-11210,Female,39,Grand Blanc,48439,Yes
+PT-11211,Female,7,Burton,48509,Yes
+PT-11212,Female,69,Flint,48503,No
+PT-11213,Male,77,Davison,48423,No
+PT-11214,Male,65,Grand Blanc,48439,No
+PT-11215,Female,29,Davison,48423,No
+PT-11216,Female,47,Burton,48509,No
+PT-11217,Male,51,Grand Blanc,48439,No
+PT-11218,Male,63,Saginaw,48601,Yes
+PT-11219,Female,65,Burton,48509,Yes
+PT-11220,female ,37,Flint,48503,No
+PT-11221,Female,53,Flint,48503,No
+PT-11222,Female,61,Davison,48423,Yes
+PT-11223,female ,81,Flint,48503,Yes
+PT-11224,Female,66,Grand Blanc,48439,Yes
+PT-11225,Male,67,Grand Blanc,48439,Yes
+PT-11226,Female,53,Flint,48503,No
+PT-11227,Female,80,Fenton,48430,Yes
+PT-11228,MALE,60,Flint,48503,No
+PT-11229,Female,34,Flint,48503,Yes
+PT-11230,Male,80,Grand Blanc,48439,Yes
+PT-11231,Female,65,Flint,48503,Yes
+PT-11232,Female,43,Saginaw,48601,No
+PT-11233,Female,42,Flint,48503,Yes
+PT-11234,Male,57,Saginaw,48601,No
+PT-11235,Female,61,Flint,48503,No
+PT-11236,Male,55,Grand Blanc,48439,Yes
+PT-11237,Female,58,Davison,48423,No
+PT-11238,female ,85,Flint,48503,Yes
+PT-11239,Female,73,Fenton,48430,Yes
+PT-11240,Male,55,Saginaw,48601,No
+PT-11241,Male,70,Grand Blanc,48439,Yes
+PT-11242,Male,31,Grand Blanc,48439,No
+PT-11243,Male,59,Fenton,48430,Yes
+PT-11244,Male,88,Flint,48503,Yes
+PT-11245,Male,47,Grand Blanc,48439,No
+PT-11246,Female,35,Grand Blanc,48439,No
+PT-11247,Female,38,Grand Blanc,48439,No
+PT-11248,Male,30,Fenton,48430,Yes
+PT-11249,Male,36,Grand Blanc,48439,Yes
+PT-11250,Male,44,Flint,48503,No
+PT-11251,Male,23,Burton,48509,No
+PT-11252,Female,52,Flint,48503,Yes
+PT-11253,Female,70,Grand Blanc,48439,No
+PT-11254,Male,33,Fenton,48430,No
+PT-11255,Female,82,Grand Blanc,48439,Yes
+PT-11256,Female,62,Fenton,48430,No
+PT-11257,Male,72,Davison,48423,Yes
+PT-11258,Female,38,Flint,48503,No
+PT-11259,Male,69,Burton,48509,Yes
+PT-11260,Female,30,Flint,48503,No
+PT-11261,Male,69,Flint,48503,Yes
+PT-11262,Female,55,Davison,48423,No
+PT-11263,Female,63,Davison,48423,Yes
+PT-11264,Female,28,Flint,48503,No
+PT-11265,Female,34,Burton,48509,No
+PT-11266,Female,63,Saginaw,48601,Yes
+PT-11267,Female,33,Saginaw,48601,Yes
+PT-11268,Male,61,Burton,48509,Yes
+PT-11269,Female,24,Flint,48503,No
+PT-11270,Male,68,Flint,48503,No
+PT-11271,Male,27,Saginaw,48601,No
+PT-11272,Male,63,Grand Blanc,48439,No
+PT-11273,Female,64,Burton,48509,Yes
+PT-11274,Male,38,Flint,48503,No
+PT-11275,Female,63,Flint,48503,Yes
+PT-11276,Female,57,Flint,48503,No
+PT-11277,MALE,41,Saginaw,48601,No
+PT-11278,Female,31,Grand Blanc,48439,Yes
+PT-11279,Male,12,Burton,48509,No
+PT-11280,Male,58,Grand Blanc,48439,No
+PT-11281,Male,20,Grand Blanc,48439,Yes
+PT-11282,Male,53,Flint,48503,Yes
+PT-11283,Female,46,Burton,48509,No
+PT-11284,Female,65,Flint,48503,Yes
+PT-11285,Male,45,Flint,48503,Yes
+PT-11286,Female,45,Grand Blanc,48439,Yes
+PT-11287,Female,66,Flint,48503,Yes
+PT-11288,Female,58,Saginaw,48601,No
+PT-11289,Female,58,Saginaw,48601,No
+PT-11290,Female,61,Flint,48503,No
+PT-11291,Female,21,Burton,48509,No
+PT-11292,Male,67,Davison,48423,No
+PT-11293,Male,64,Grand Blanc,48439,Yes
+PT-11294,Male,31,Davison,48423,No
+PT-11295,Female,47,Saginaw,48601,No
+PT-11296,Female,51,Grand Blanc,48439,No
+PT-11297,Female,49,Grand Blanc,48439,No
+PT-11298,Male,58,Saginaw,48601,No
+PT-11299,Male,80,Burton,48509,No
+PT-11300,Female,73,Grand Blanc,48439,No
+PT-11301,Male,25,Flint,48503,No
+PT-11302,Female,64,Flint,48503,Yes
+PT-11303,Male,78,Fenton,48430,Yes
+PT-11304,Male,59,Fenton,48430,No
+PT-11305,Male,73,Saginaw,48601,Yes
+PT-11306,Male,92,Flint,48503,No
+PT-11307,Male,72,Burton,48509,No
+PT-11308,Female,56,Burton,48509,No
+PT-11309,Male,72,Flint,48503,No
+PT-11310,Female,54,Grand Blanc,48439,No
+PT-11311,Male,52,Saginaw,48601,No
+PT-11312,Male,44,Davison,48423,No
+PT-11313,Male,83,Flint,48503,Yes
+PT-11314,Female,35,Burton,48509,No
+PT-11315,Male,82,Flint,48503,Yes
+PT-11316,Male,61,Burton,48509,Yes
+PT-11317,Male,24,Fenton,48430,Yes
+PT-11318,Female,59,Burton,48509,No
+PT-11319,Female,9,Saginaw,48601,No
+PT-11320,Female,64,Burton,48509,No
+PT-11321,Female,69,Flint,48503,Yes
+PT-11322,Male,40,Fenton,48430,No
+PT-11323,Female,54,Grand Blanc,48439,Yes
+PT-11324,MALE,91,Flint,48503,Yes
+PT-11325,Female,41,Flint,48503,No
+PT-11326,Female,30,Flint,48503,No
+PT-11327,Male,81,Fenton,48430,No
+PT-11328,Male,91,Flint,48503,Yes
+PT-11329,Male,52,Davison,48423,No
+PT-11330,Male,72,Burton,48509,No
+PT-11331,Male,78,Flint,48503,No
+PT-11332,Female,37,Davison,48423,No
+PT-11333,MALE,42,Flint,48503,No
+PT-11334,MALE,76,Flint,48503,Yes
+PT-11335,Male,85,Burton,48509,Yes
+PT-11336,Female,63,Flint,48503,No
+PT-11337,Male,34,Grand Blanc,48439,No
+PT-11338,Female,91,Burton,48509,Yes
+PT-11339,Female,41,Burton,48509,No
+PT-11340,Female,45,Flint,48503,No
+PT-11341,Female,58,Saginaw,48601,No
+PT-11342,Male,83,Burton,48509,Yes
+PT-11343,Male,69,Davison,48423,Yes
+PT-11344,Male,60,Grand Blanc,48439,No
+PT-11345,Female,61,Burton,48509,Yes
+PT-11346,Female,52,Davison,48423,No
+PT-11347,Female,63,Burton,48509,Yes
+PT-11348,MALE,1,Fenton,48430,No
+PT-11349,Female,46,Flint,48503,No
+PT-11350,Male,56,Grand Blanc,48439,Yes
+PT-11351,Male,28,Flint,48503,No
+PT-11352,Female,59,Flint,48503,Yes
+PT-11353,Male,47,Davison,48423,No
+PT-11354,Male,87,Flint,48503,Yes
+PT-11355,Male,83,Saginaw,48601,Yes
+PT-11356,Male,42,Saginaw,48601,No
+PT-11357,Female,48,Flint,48503,No
+PT-11358,Female,50,Flint,48503,No
+PT-11359,Male,42,Davison,48423,No
+PT-11360,Male,55,Saginaw,48601,No
+PT-11361,Female,36,Flint,48503,No
+PT-11362,Male,29,Flint,48503,No
+PT-11363,Male,64,Burton,48509,No
+PT-11364,Male,64,Fenton,48430,Yes
+PT-11365,Female,35,Flint,48503,No
+PT-11366,Male,69,Fenton,48430,Yes
+PT-11367,Male,39,Grand Blanc,48439,Yes
+PT-11368,Female,57,Grand Blanc,48439,No
+PT-11369,Female,68,Flint,48503,Yes
+PT-11370,MALE,51,Flint,48503,Yes
+PT-11371,Female,61,Flint,48503,No
+PT-11372,Male,41,Flint,48503,Yes
+PT-11373,Male,48,Flint,48503,No
+PT-11374,Female,47,Grand Blanc,48439,No
+PT-11375,Male,37,Flint,48503,No
+PT-11376,Female,48,Saginaw,48601,No
+PT-11377,Male,21,Flint,48503,No
+PT-11378,Female,42,Flint,48503,No
+PT-11379,Male,46,Burton,48509,No
+PT-11380,Female,46,Saginaw,48601,No
+PT-11381,Female,47,Flint,48503,Yes
+PT-11382,female ,50,Fenton,48430,No
+PT-11383,Female,61,Fenton,48430,Yes
+PT-11384,Male,69,Burton,48509,Yes
+PT-11385,Female,39,Grand Blanc,48439,No
+PT-11386,Male,27,Fenton,48430,No
+PT-11387,Female,31,Grand Blanc,48439,No
+PT-11388,female ,42,Burton,48509,No
+PT-11389,Female,44,Fenton,48430,No
+PT-11390,Female,36,Grand Blanc,48439,Yes
+PT-11391,Female,26,Davison,48423,No
+PT-11392,Female,42,Grand Blanc,48439,No
+PT-11393,Male,55,Davison,48423,Yes
+PT-11394,Female,63,Flint,48503,No
+PT-11395,Male,40,Grand Blanc,48439,No
+PT-11396,Female,43,Grand Blanc,48439,No
+PT-11397,Female,33,Saginaw,48601,No
+PT-11398,Male,51,Grand Blanc,48439,No
+PT-11399,Male,35,Grand Blanc,48439,Yes
+PT-11400,Female,63,Flint,48503,No
+PT-11401,Female,16,Burton,48509,No
+PT-11402,Female,44,Burton,48509,No
+PT-11403,Male,58,Grand Blanc,48439,No
+PT-11404,Male,55,Flint,48503,No
+PT-11405,Female,95,Flint,48503,No
+PT-11406,Male,58,Grand Blanc,48439,Yes
+PT-11407,Male,31,Flint,48503,No
+PT-11408,Male,50,Fenton,48430,No
+PT-11409,Male,16,Grand Blanc,48439,No
+PT-11410,Female,50,Flint,48503,No
+PT-11411,Female,35,Flint,48503,Yes
+PT-11412,Female,70,Saginaw,48601,No
+PT-11413,Female,41,Saginaw,48601,Yes
+PT-11414,Male,49,Davison,48423,No
+PT-11415,Male,39,Flint,48503,No
+PT-11416,Female,86,Grand Blanc,48439,No
+PT-11417,Female,45,Flint,48503,No
+PT-11418,Female,88,Flint,48503,No
+PT-11419,Male,68,Burton,48509,Yes
+PT-11420,Female,61,Fenton,48430,Yes
+PT-11421,Male,59,Davison,48423,No
+PT-11422,Female,59,Davison,48423,Yes
+PT-11423,Female,13,Flint,48503,Yes
+PT-11424,MALE,46,Fenton,48430,No
+PT-11425,female ,68,Flint,48503,No
+PT-11426,Female,51,Grand Blanc,48439,No
+PT-11427,female ,23,Fenton,48430,No
+PT-11428,Male,50,Grand Blanc,48439,No
+PT-11429,Male,86,Flint,48503,No
+PT-11430,Female,76,Flint,48503,Yes
+PT-11431,Male,50,Fenton,48430,No
+PT-11432,Male,71,Fenton,48430,No
+PT-11433,Male,44,Flint,48503,Yes
+PT-11434,Female,17,Davison,48423,No
+PT-11435,Female,33,Flint,48503,No
+PT-11436,Female,83,Flint,48503,Yes
+PT-11437,Male,46,Fenton,48430,No
+PT-11438,Female,47,Fenton,48430,No
+PT-11439,Male,46,Saginaw,48601,Yes
+PT-11440,female ,90,Flint,48503,Yes
+PT-11441,Female,84,Fenton,48430,Yes
+PT-11442,Male,95,Burton,48509,No
+PT-11443,Female,48,Saginaw,48601,No
+PT-11444,Male,57,Grand Blanc,48439,No
+PT-11445,Female,21,Fenton,48430,Yes
+PT-11446,Male,81,Burton,48509,Yes
+PT-11447,Male,28,Flint,48503,No
+PT-11448,female ,56,Flint,48503,No
+PT-11449,Male,30,Flint,48503,No
+PT-11450,Male,40,Burton,48509,No
+PT-11451,Male,35,Davison,48423,Yes
+PT-11452,Male,39,Burton,48509,No
+PT-11453,Male,41,Burton,48509,No
+PT-11454,Female,41,Burton,48509,No
+PT-11455,Male,68,Grand Blanc,48439,Yes
+PT-11456,Male,29,Flint,48503,No
+PT-11457,Male,56,Flint,48503,No
+PT-11458,Female,76,Flint,48503,Yes
+PT-11459,Male,41,Grand Blanc,48439,No
+PT-11460,Female,37,Burton,48509,Yes
+PT-11461,Male,47,Flint,48503,No
+PT-11462,Female,75,Flint,48503,No
+PT-11463,Male,55,Flint,48503,No
+PT-11464,MALE,41,Grand Blanc,48439,No
+PT-11465,Female,61,Saginaw,48601,Yes
+PT-11466,MALE,29,Davison,48423,No
+PT-11467,Female,65,Fenton,48430,Yes
+PT-11468,Male,60,Grand Blanc,48439,No
+PT-11469,Male,45,Fenton,48430,No
+PT-11470,Male,35,Davison,48423,No
+PT-11471,Male,34,Fenton,48430,No
+PT-11472,Male,62,Grand Blanc,48439,Yes
+PT-11473,Female,76,Burton,48509,No
+PT-11474,Female,39,Davison,48423,No
+PT-11475,Male,61,Burton,48509,Yes
+PT-11476,Male,10,Burton,48509,No
+PT-11477,Male,40,Flint,48503,No
+PT-11478,Male,51,Burton,48509,No
+PT-11479,Female,33,Grand Blanc,48439,No
+PT-11480,Male,33,Burton,48509,No
+PT-11481,Female,38,Grand Blanc,48439,No
+PT-11482,Male,57,Flint,48503,No
+PT-11483,Female,48,Flint,48503,No
+PT-11484,Female,7,Burton,48509,Yes
+PT-11485,Female,9,Grand Blanc,48439,No
+PT-11486,Female,39,Fenton,48430,No
+PT-11487,Male,61,Davison,48423,Yes
+PT-11488,Female,1,Grand Blanc,48439,No
+PT-11489,Female,42,Grand Blanc,48439,No
+PT-11490,Female,41,Grand Blanc,48439,No
+PT-11491,Female,79,Davison,48423,Yes
+PT-11492,Female,44,Burton,48509,No
+PT-11493,Female,59,Flint,48503,No
+PT-11494,Male,54,Grand Blanc,48439,No
+PT-11495,Male,9,Burton,48509,Yes
+PT-11496,Male,67,Davison,48423,No
+PT-11497,Female,56,Davison,48423,No
+PT-11498,Female,62,Burton,48509,Yes
+PT-11499,Male,95,Grand Blanc,48439,Yes
+PT-11500,Male,10,Grand Blanc,48439,No
+PT-11501,Female,86,Grand Blanc,48439,Yes
+PT-11502,Female,46,Flint,48503,No
+PT-11503,Female,57,Grand Blanc,48439,No
+PT-11504,Female,51,Flint,48503,No
+PT-11505,Female,43,Flint,48503,No
+PT-11506,Male,40,Saginaw,48601,Yes
+PT-11507,Male,58,Burton,48509,No
+PT-11508,Male,21,Davison,48423,Yes
+PT-11509,Male,67,Fenton,48430,No
+PT-11510,Male,43,Grand Blanc,48439,No
+PT-11511,Male,29,Fenton,48430,No
+PT-11512,female ,42,Flint,48503,No
+PT-11513,Female,77,Burton,48509,No
+PT-11514,Female,41,Flint,48503,No
+PT-11515,Female,59,Saginaw,48601,No
+PT-11516,Male,37,Flint,48503,No
+PT-11517,Male,67,Flint,48503,No
+PT-11518,Female,65,Saginaw,48601,Yes
+PT-11519,Male,88,Grand Blanc,48439,Yes
+PT-11520,Female,48,Fenton,48430,No
+PT-11521,Male,65,Fenton,48430,Yes
+PT-11522,Female,53,Davison,48423,No
+PT-11523,Female,77,Saginaw,48601,No
+PT-11524,Male,37,Saginaw,48601,No
+PT-11525,Female,66,Grand Blanc,48439,Yes
+PT-11526,Female,48,Davison,48423,Yes
+PT-11527,Female,50,Burton,48509,Yes
+PT-11528,Male,53,Burton,48509,No
+PT-11529,Male,57,Grand Blanc,48439,Yes
+PT-11530,Female,49,Fenton,48430,Yes
+PT-11531,Male,56,Saginaw,48601,No
+PT-11532,Male,83,Saginaw,48601,Yes
+PT-11533,Female,71,Flint,48503,Yes
+PT-11534,Female,69,Grand Blanc,48439,Yes
+PT-11535,Female,42,Flint,48503,No
+PT-11536,Female,34,Davison,48423,Yes
+PT-11537,Male,71,Fenton,48430,Yes
+PT-11538,Female,69,Flint,48503,No
+PT-11539,Male,81,Grand Blanc,48439,Yes
+PT-11540,Male,39,Flint,48503,No
+PT-11541,Female,47,Flint,48503,Yes
+PT-11542,Male,19,Saginaw,48601,No
+PT-11543,Female,44,Burton,48509,No
+PT-11544,female ,71,Flint,48503,Yes
+PT-11545,Male,42,Burton,48509,Yes
+PT-11546,Male,64,Grand Blanc,48439,No
+PT-11547,Male,48,Saginaw,48601,No
+PT-11548,Female,58,Flint,48503,No
+PT-11549,Male,29,Flint,48503,Yes
+PT-11550,female ,53,Flint,48503,No
+PT-11551,Male,1,Fenton,48430,No
+PT-11552,Male,48,Fenton,48430,No
+PT-11553,Male,19,Fenton,48430,No
+PT-11554,Female,76,Flint,48503,Yes
+PT-11555,Female,67,Flint,48503,No
+PT-11556,Male,61,Grand Blanc,48439,Yes
+PT-11557,Female,82,Fenton,48430,Yes
+PT-11558,Male,33,Grand Blanc,48439,No
+PT-11559,Male,86,Burton,48509,Yes
+PT-11560,Female,70,Davison,48423,No
+PT-11561,Female,47,Davison,48423,No
+PT-11562,Male,74,Flint,48503,Yes
+PT-11563,Female,29,Flint,48503,No
+PT-11564,Male,35,Grand Blanc,48439,No
+PT-11565,Female,39,Fenton,48430,No
+PT-11566,Male,41,Davison,48423,Yes
+PT-11567,Female,30,Flint,48503,No
+PT-11568,Male,76,Flint,48503,Yes
+PT-11569,Female,46,Davison,48423,No
+PT-11570,Male,59,Davison,48423,No
+PT-11571,Female,40,Flint,48503,No
+PT-11572,Male,15,Burton,48509,No
+PT-11573,Male,57,Grand Blanc,48439,Yes
+PT-11574,Female,13,Grand Blanc,48439,Yes
+PT-11575,Female,50,Saginaw,48601,No
+PT-11576,Female,24,Davison,48423,No
+PT-11577,Male,91,Fenton,48430,Yes
+PT-11578,Male,70,Grand Blanc,48439,Yes
+PT-11579,Male,54,Davison,48423,No
+PT-11580,Female,77,Flint,48503,Yes
+PT-11581,Female,35,Flint,48503,No
+PT-11582,Male,62,Burton,48509,No
+PT-11583,Male,55,Grand Blanc,48439,No
+PT-11584,MALE,57,Fenton,48430,No
+PT-11585,Female,77,Burton,48509,Yes
+PT-11586,Male,66,Grand Blanc,48439,Yes
+PT-11587,Female,57,Grand Blanc,48439,No
+PT-11588,Female,18,Grand Blanc,48439,No
+PT-11589,Male,32,Grand Blanc,48439,No
+PT-11590,Male,49,Burton,48509,Yes
+PT-11591,MALE,53,Davison,48423,Yes
+PT-11592,Female,29,Grand Blanc,48439,No
+PT-11593,Female,95,Grand Blanc,48439,Yes
+PT-11594,Male,82,Burton,48509,Yes
+PT-11595,Male,64,Davison,48423,Yes
+PT-11596,Female,53,Flint,48503,No
+PT-11597,Female,47,Flint,48503,No
+PT-11598,Female,32,Burton,48509,No
+PT-11599,Male,53,Flint,48503,No
+PT-11600,Female,57,Grand Blanc,48439,No
+PT-11601,Female,27,Fenton,48430,No
+PT-11602,Female,58,Burton,48509,Yes
+PT-11603,Female,48,Burton,48509,No
+PT-11604,Female,13,Fenton,48430,Yes
+PT-11605,Male,34,Fenton,48430,No
+PT-11606,Female,43,Grand Blanc,48439,Yes
+PT-11607,Male,89,Flint,48503,Yes
+PT-11608,Female,63,Grand Blanc,48439,No
+PT-11609,Male,25,Grand Blanc,48439,No
+PT-11610,Male,61,Fenton,48430,Yes
+PT-11611,Male,21,Davison,48423,Yes
+PT-11612,Male,73,Saginaw,48601,Yes
+PT-11613,Female,42,Burton,48509,Yes
+PT-11614,Female,50,Grand Blanc,48439,No
+PT-11615,Male,78,Grand Blanc,48439,Yes
+PT-11616,MALE,26,Davison,48423,No
+PT-11617,Male,24,Burton,48509,No
+PT-11618,Male,40,Burton,48509,No
+PT-11619,Male,72,Fenton,48430,Yes
+PT-11620,Female,21,Fenton,48430,No
+PT-11621,Female,1,Davison,48423,No
+PT-11622,Male,42,Grand Blanc,48439,Yes
+PT-11623,female ,63,Fenton,48430,Yes
+PT-11624,Female,76,Davison,48423,No
+PT-11625,Male,42,Flint,48503,No
+PT-11626,Female,43,Burton,48509,No
+PT-11627,Male,75,Flint,48503,Yes
+PT-11628,Female,14,Saginaw,48601,No
+PT-11629,Female,44,Grand Blanc,48439,No
+PT-11630,Male,55,Burton,48509,No
+PT-11631,Female,60,Grand Blanc,48439,No
+PT-11632,Male,41,Fenton,48430,Yes
+PT-11633,Male,52,Grand Blanc,48439,Yes
+PT-11634,Male,2,Flint,48503,No
+PT-11635,Female,38,Flint,48503,No
+PT-11636,Female,61,Saginaw,48601,Yes
+PT-11637,Female,32,Grand Blanc,48439,Yes
+PT-11638,MALE,53,Grand Blanc,48439,No
+PT-11639,Male,60,Fenton,48430,No
+PT-11640,Male,45,Burton,48509,No
+PT-11641,Male,55,Saginaw,48601,No
+PT-11642,Male,32,Grand Blanc,48439,No
+PT-11643,Male,47,Burton,48509,Yes
+PT-11644,Female,64,Flint,48503,Yes
+PT-11645,Male,55,Grand Blanc,48439,No
+PT-11646,Female,40,Fenton,48430,No
+PT-11647,Male,56,Burton,48509,No
+PT-11648,Male,66,Fenton,48430,No
+PT-11649,Male,11,Flint,48503,No
+PT-11650,Female,75,Flint,48503,Yes
+PT-11651,Female,45,Flint,48503,No
+PT-11652,Female,60,Saginaw,48601,No
+PT-11653,Female,75,Flint,48503,No
+PT-11654,Female,24,Flint,48503,No
+PT-11655,Male,37,Flint,48503,No
+PT-11656,Male,46,Burton,48509,No
+PT-11657,Female,36,Flint,48503,No
+PT-11658,Female,86,Saginaw,48601,Yes
+PT-11659,Female,34,Flint,48503,Yes
+PT-11660,Male,40,Davison,48423,No
+PT-11661,Male,56,Grand Blanc,48439,No
+PT-11662,Male,27,Fenton,48430,Yes
+PT-11663,Male,44,Davison,48423,No
+PT-11664,MALE,58,Grand Blanc,48439,No
+PT-11665,Male,45,Saginaw,48601,No
+PT-11666,Female,50,Flint,48503,No
+PT-11667,Male,41,Saginaw,48601,No
+PT-11668,Female,21,Fenton,48430,No
+PT-11669,Male,58,Flint,48503,Yes
+PT-11670,Female,87,Grand Blanc,48439,Yes
+PT-11671,Male,52,Flint,48503,No
+PT-11672,Male,56,Grand Blanc,48439,No
+PT-11673,Male,65,Grand Blanc,48439,Yes
+PT-11674,Male,26,Grand Blanc,48439,Yes
+PT-11675,Female,86,Flint,48503,Yes
+PT-11676,Female,56,Davison,48423,No
+PT-11677,Female,84,Grand Blanc,48439,No
+PT-11678,Female,37,Grand Blanc,48439,Yes
+PT-11679,Male,88,Burton,48509,Yes
+PT-11680,Female,67,Grand Blanc,48439,Yes
+PT-11681,MALE,63,Grand Blanc,48439,Yes
+PT-11682,Male,56,Grand Blanc,48439,No
+PT-11683,Male,47,Saginaw,48601,No
+PT-11684,Female,76,Davison,48423,Yes
+PT-11685,Male,54,Flint,48503,No
+PT-11686,Male,12,Fenton,48430,No
+PT-11687,Male,29,Burton,48509,No
+PT-11688,Male,48,Fenton,48430,No
+PT-11689,Male,58,Fenton,48430,Yes
+PT-11690,Female,50,Burton,48509,No
+PT-11691,Male,76,Flint,48503,Yes
+PT-11692,Female,12,Grand Blanc,48439,No
+PT-11693,Female,54,Flint,48503,No
+PT-11694,Female,15,Davison,48423,No
+PT-11695,Female,67,Burton,48509,Yes
+PT-11696,Female,50,Davison,48423,No
+PT-11697,Female,60,Saginaw,48601,No
+PT-11698,female ,34,Grand Blanc,48439,Yes
+PT-11699,Male,77,Fenton,48430,Yes
+PT-11700,female ,72,Fenton,48430,No
+PT-11701,Female,63,Saginaw,48601,Yes
+PT-11702,Female,49,Saginaw,48601,No
+PT-11703,Male,63,Fenton,48430,No
+PT-11704,Female,37,Flint,48503,Yes
+PT-11705,Female,69,Davison,48423,Yes
+PT-11706,Male,84,Grand Blanc,48439,No
+PT-11707,Female,73,Fenton,48430,Yes
+PT-11708,Male,37,Saginaw,48601,Yes
+PT-11709,Male,59,Flint,48503,No
+PT-11710,Female,26,Burton,48509,No
+PT-11711,Female,63,Flint,48503,Yes
+PT-11712,Male,61,Flint,48503,Yes
+PT-11713,Female,14,Flint,48503,No
+PT-11714,Female,28,Fenton,48430,No
+PT-11715,MALE,46,Saginaw,48601,No
+PT-11716,Female,45,Saginaw,48601,No
+PT-11717,Male,27,Grand Blanc,48439,Yes
+PT-11718,MALE,59,Davison,48423,No
+PT-11719,Female,57,Fenton,48430,No
+PT-11720,Female,48,Flint,48503,No
+PT-11721,Female,36,Grand Blanc,48439,No
+PT-11722,Female,72,Flint,48503,No
+PT-11723,Female,85,Saginaw,48601,Yes
+PT-11724,Male,42,Burton,48509,No
+PT-11725,Female,39,Fenton,48430,Yes
+PT-11726,Male,61,Flint,48503,Yes
+PT-11727,MALE,44,Fenton,48430,No
+PT-11728,Male,49,Grand Blanc,48439,Yes
+PT-11729,Male,66,Flint,48503,Yes
+PT-11730,Female,13,Burton,48509,No
+PT-11731,Male,78,Grand Blanc,48439,No
+PT-11732,Male,53,Davison,48423,No
+PT-11733,Female,43,Flint,48503,No
+PT-11734,Female,50,Fenton,48430,Yes
+PT-11735,Male,51,Flint,48503,No
+PT-11736,Female,17,Burton,48509,No
+PT-11737,Female,81,Grand Blanc,48439,Yes
+PT-11738,Female,52,Grand Blanc,48439,No
+PT-11739,Female,60,Davison,48423,No
+PT-11740,Male,71,Flint,48503,Yes
+PT-11741,Male,31,Davison,48423,No
+PT-11742,Male,61,Saginaw,48601,Yes
+PT-11743,Female,46,Grand Blanc,48439,No
+PT-11744,Female,68,Flint,48503,Yes
+PT-11745,Male,9,Fenton,48430,No
+PT-11746,Female,50,Saginaw,48601,Yes
+PT-11747,Female,39,Saginaw,48601,No
+PT-11748,Male,60,Burton,48509,No
+PT-11749,Female,61,Davison,48423,No
+PT-11750,Male,37,Grand Blanc,48439,Yes
+PT-11751,Female,37,Saginaw,48601,No
+PT-11752,Female,49,Saginaw,48601,No
+PT-11753,Female,34,Grand Blanc,48439,Yes
+PT-11754,MALE,68,Flint,48503,No
+PT-11755,Male,44,Grand Blanc,48439,No
+PT-11756,female ,1,Flint,48503,No
+PT-11757,Male,44,Davison,48423,No
+PT-11758,Female,31,Flint,48503,Yes
+PT-11759,Male,19,Grand Blanc,48439,No
+PT-11760,Female,27,Flint,48503,Yes
+PT-11761,Male,54,Saginaw,48601,No
+PT-11762,Female,78,Burton,48509,Yes
+PT-11763,Male,58,Flint,48503,No
+PT-11764,Female,39,Grand Blanc,48439,Yes
+PT-11765,Female,61,Saginaw,48601,Yes
+PT-11766,Male,42,Davison,48423,No
+PT-11767,Female,38,Flint,48503,Yes
+PT-11768,Female,28,Grand Blanc,48439,No
+PT-11769,Female,16,Grand Blanc,48439,Yes
+PT-11770,Female,44,Grand Blanc,48439,No
+PT-11771,Male,55,Burton,48509,No
+PT-11772,Male,50,Saginaw,48601,No
+PT-11773,female ,43,Flint,48503,No
+PT-11774,Male,33,Davison,48423,No
+PT-11775,Female,64,Flint,48503,Yes
+PT-11776,Male,25,Fenton,48430,No
+PT-11777,Female,67,Fenton,48430,No
+PT-11778,Female,31,Grand Blanc,48439,No
+PT-11779,Male,36,Flint,48503,No
+PT-11780,Female,22,Burton,48509,No
+PT-11781,Male,41,Grand Blanc,48439,No
+PT-11782,Female,71,Flint,48503,No
+PT-11783,Male,62,Burton,48509,No
+PT-11784,Male,71,Saginaw,48601,Yes
+PT-11785,Male,62,Flint,48503,Yes
+PT-11786,Male,29,Davison,48423,No
+PT-11787,Male,45,Flint,48503,No
+PT-11788,Female,36,Davison,48423,No
+PT-11789,Male,78,Burton,48509,Yes
+PT-11790,Female,28,Davison,48423,No
+PT-11791,Male,69,Flint,48503,Yes
+PT-11792,Male,69,Burton,48509,Yes
+PT-11793,Male,88,Burton,48509,Yes
+PT-11794,Female,43,Flint,48503,Yes
+PT-11795,Female,66,Grand Blanc,48439,Yes
+PT-11796,Male,95,Grand Blanc,48439,Yes
+PT-11797,Female,39,Grand Blanc,48439,No
+PT-11798,Female,21,Davison,48423,No
+PT-11799,Female,14,Flint,48503,Yes

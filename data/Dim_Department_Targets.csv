@@ -1,0 +1,8 @@
+Department_Code,Department_Name,Service_Line,Target_LOS_Days,Target_Readmission_Rate,Target_Wait_Mins,Target_Satisfaction
+CARD,Cardiology,Acute Care,4.2,0.14,35,4.3
+ONCO,Oncology,Specialty Care,5.5,0.16,40,4.2
+ORTH,Orthopedics,Surgical,3.4,0.08,30,4.4
+NEUR,Neurology,Specialty Care,4.8,0.12,38,4.1
+EMER,Emergency Medicine,Acute Care,1.8,0.18,65,3.6
+PEDI,Pediatrics,General Care,2.5,0.06,28,4.6
+GSUR,General Surgery,Surgical,3.8,0.1,32,4.3
